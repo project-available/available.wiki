@@ -38,10 +38,12 @@ Clearly, the system doesn't have any statistical functionality. After contacting
 
 ### Business Canvas model
 
-<img width="1798" height="765" alt="image" src="https://github.com/user-attachments/assets/c0421fdb-4b9b-4d59-91d1-bb1e6f815a60" />
+<img width="1798" height="505" alt="image" src="https://github.com/user-attachments/assets/c0421fdb-4b9b-4d59-91d1-bb1e6f815a60" />
 
 
- MVP Features are:
+MVP Features are:
+* Authentication system
+* Booking service
 
  Listed and prioritized using Impact-Effort Matrix
 
