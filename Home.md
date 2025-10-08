@@ -1,6 +1,3 @@
-## Available
-
-
 <p align="center">
   <h2 align="center">Available</h2>
     <div align="center">
@@ -34,21 +31,20 @@ The current way of keeping track of these bookings was recording all of the requ
 
 <img width="528" height="399" alt="image" src="https://github.com/user-attachments/assets/30e2f47b-53cd-48b0-8e29-bd0c73aeb737" />
 
-Clearly, the system doesn't have any statistical functionality. After contacting the current librarian in charge, we decided to work together to bring up a better way to keep track for all of these data
+Clearly, the system doesn't have any statistical functionality. After contacting the current librarian in charge, we decided to work together to bring up a better way to keep track of all of this data
 
 ### Business Canvas model
 
-<img width="1798" height="505" alt="image" src="https://github.com/user-attachments/assets/c0421fdb-4b9b-4d59-91d1-bb1e6f815a60" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/c0421fdb-4b9b-4d59-91d1-bb1e6f815a60" />
 
 
-MVP Features are:
+### MVP Features
 * Authentication system
 * Booking service
 
- Listed and prioritized using Impact-Effort Matrix
+* Listed and prioritized using Impact-Effort Matrix
+*  Explained clearly (why these are chosen for the first release)
 
- Explained clearly (why these are chosen for the first release)
-
- User Flows created for at least two crucial MVP features (e.g., sign-up, booking, payment)
+User Flows created for at least two crucial MVP features (e.g., sign-up, booking, payment)
 
  Wiki pages are well-organized with headings and navigation links
