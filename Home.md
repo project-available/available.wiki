@@ -41,10 +41,3 @@ Clearly, the system doesn't have any statistical functionality. After contacting
 ### MVP Features
 * Authentication system
 * Booking service
-
-* Listed and prioritized using Impact-Effort Matrix
-*  Explained clearly (why these are chosen for the first release)
-
-User Flows created for at least two crucial MVP features (e.g., sign-up, booking, payment)
-
- Wiki pages are well-organized with headings and navigation links
