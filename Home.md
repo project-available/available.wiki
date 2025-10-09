@@ -50,7 +50,10 @@ Clearly, a booking system would easily solve all of the existing problems, thus 
 
 ### MVP Features
 * Authentication system
+* User profile
+* Booking history
 * Booking service
+* Statistics 
 
 
 ```mermaid
@@ -59,6 +62,7 @@ config:
   theme: redux
   layout: dagre
 ---
+%%| fig-height: 10
 flowchart TB
     Start(["Start"]) --> D{"Already a member?"}
     D -- No --> E["Want to register?"]
