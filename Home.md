@@ -29,7 +29,7 @@ When asked if they have any problems with the current system, here is the result
 
 The majority have the same problem of getting an overlapping timeline when booking because of couldn't see available timeslots.
 
-#### Compare the current system with our system
+### Compare between systems
 
 | Criteria                 | Traditional Booking (via Librarian)                         | Our app                                     |
 |--------------------------|-------------------------------------------------------------|-------------------------------------------------------|
