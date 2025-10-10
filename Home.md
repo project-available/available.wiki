@@ -49,12 +49,15 @@ Clearly, a booking system would easily solve all of the existing problems, thus 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/c0421fdb-4b9b-4d59-91d1-bb1e6f815a60" />
 
 ### 5. MVP Features
+These are core features of the app that we want to have in our first release:
 * Authentication system
 * User profile
 * Booking service
-* Booking history
+  * Real-time update on rooms' status 
+  * Reserve a room
+  * Booking history
 * Statistics 
-<img width="669" alt="Impact Effort Matrix" src="https://github.com/user-attachments/assets/3b4a3996-7c88-49c6-8455-3857d2550cbc" />
+<img width="640" alt="Impact Effort Matrix (Copy)" src="https://github.com/user-attachments/assets/5370e2ae-9e7b-48a9-b167-664e71cbe6b9" />
 
 
 ```mermaid
