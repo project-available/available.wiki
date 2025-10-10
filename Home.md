@@ -29,7 +29,7 @@ When asked if they have any problems with the current system, here is the result
 
 The majority have the same problem of getting an overlapping timeline when booking because of couldn't see available timeslots.
 
-### 3. System camparison
+### 3. System comparison
 
 | Criteria                 | Traditional Booking (via Librarian)                         | Our app                                     |
 |--------------------------|-------------------------------------------------------------|-------------------------------------------------------|
@@ -51,9 +51,10 @@ Clearly, a booking system would easily solve all of the existing problems, thus 
 ### 5. MVP Features
 * Authentication system
 * User profile
-* Booking history
 * Booking service
+* Booking history
 * Statistics 
+<img width="669" alt="Impact Effort Matrix" src="https://github.com/user-attachments/assets/3b4a3996-7c88-49c6-8455-3857d2550cbc" />
 
 
 ```mermaid
