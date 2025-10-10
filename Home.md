@@ -59,7 +59,7 @@ These are core features of the app that we want to have in our first release:
 * Statistics 
 <img width="640" alt="Impact Effort Matrix (Copy)" src="https://github.com/user-attachments/assets/5370e2ae-9e7b-48a9-b167-664e71cbe6b9" />
 
-
+### 6. User flow
 ```mermaid
 ---
 config:
