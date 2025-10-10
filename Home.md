@@ -6,10 +6,10 @@
   <p align="center">No one reschedules on my watch</p>
 </p>
   
-### Project overview
+### 1. Project overview
 Our fellow students must contact the librarian via email, phone call, or message every time they wish to book a self-study room for their group of friends. As someone who uses this service frequently, I find it beneficial to create an automatic system that helps reduce repetitive tasks for the librarian when receiving booking requests and avoids overlapping with others.
 
-### Market research
+### 2. Market research
 Right now, there ain't any automatic system that runs on its own, but instead, the way it tracks the booking record was recording all of the requests in a simple spreadsheet. The student has to contact the librarian in charge and request a reservation via email, phone call, and message. We obtained this information by conducting a brief survey on our HCMUT campus, and here is what we found when asking how they were using the service.
 
 <img width="350" alt="image" src="https://github.com/user-attachments/assets/5c5a445d-f495-44b6-b9b8-03f626c6808e" />
@@ -29,7 +29,7 @@ When asked if they have any problems with the current system, here is the result
 
 The majority have the same problem of getting an overlapping timeline when booking because of couldn't see available timeslots.
 
-### Compare between systems
+### 3. System camparison
 
 | Criteria                 | Traditional Booking (via Librarian)                         | Our app                                     |
 |--------------------------|-------------------------------------------------------------|-------------------------------------------------------|
@@ -45,10 +45,10 @@ The majority have the same problem of getting an overlapping timeline when booki
 
 Clearly, a booking system would easily solve all of the existing problems, thus we created this project named it `available`
 
-### Business Canvas model
+### 4. Business Canvas model
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/c0421fdb-4b9b-4d59-91d1-bb1e6f815a60" />
 
-### MVP Features
+### 5. MVP Features
 * Authentication system
 * User profile
 * Booking history
@@ -62,9 +62,8 @@ config:
   theme: redux
   layout: dagre
 ---
-%%| fig-height: 10
 flowchart TB
-    Start(["Start"]) --> D{"Already a member?"}
+    Start(["Start registration flow"]) --> D{"Already a member?"}
     D -- No --> E["Want to register?"]
     E -- Yes --> F1["Fill registration form"]
     F1 --> R{"Valid registration?"}
@@ -82,4 +81,15 @@ flowchart TB
     K -- Yes --> K1["Reset password"]
     K1 --> H
     I -- Yes --> End2
+
+    A9(["Start booking flow"]) --> B9["Show list of available rooms"]
+    B9 --> B10["Select a room"]
+    B10 --> B11["Show room detail"]
+    B11 --> B12["Book room"]
+    B12 --> C9{"Is user logged in?"}
+    C9 -- No --> D9["Go to Login Page"]
+    C9 -- Yes --> E9["Fill Booking Form"]
+    E9 --> F9{"Valid booking request?"}
+    F9 -- Yes --> G9(["User book successfully"])
+    F9 -- No --> B9
 ```
